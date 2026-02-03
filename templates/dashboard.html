@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}לוח בקרה{% endblock %}
+{% block content %}
+  <h1>ברוך הבא, {{ username }}!</h1>
+  <p>נכנסת למערכת באמצעות אימות דו‑שלבי.</p>
+  <p><a href="{{ url_for('logout') }}">התנתק</a></p>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}אימות דו‑שלבי{% endblock %}
+{% block content %}
+  <h1>אימות דו‑שלבי (TOTP)</h1>
+  <p>אנא הזן/י את קוד ה‑TOTP מתוך אפליקציית המאמת שלך.</p>
+  <form method="post">
+    <label for="token">קוד אימות:</label>
+    <input type="number" id="token" name="token" required />
+    <button type="submit">אימות</button>
+  </form>
+  <p><a href="{{ url_for('login') }}">חזרה להתחברות</a></p>
+{% endblock %}

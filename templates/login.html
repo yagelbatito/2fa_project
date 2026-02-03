@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}התחברות{% endblock %}
+{% block content %}
+  <h1>התחברות</h1>
+  <form method="post">
+    <label for="username">שם משתמש:</label>
+    <input type="text" id="username" name="username" required />
+    <label for="password">סיסמה:</label>
+    <input type="password" id="password" name="password" required />
+    <button type="submit">כניסה</button>
+  </form>
+  <p>אין לך חשבון? <a href="{{ url_for('register') }}">הרשמה</a></p>
+{% endblock %}

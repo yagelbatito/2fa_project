@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}סריקת קוד QR{% endblock %}
+{% block content %}
+  <h1>סריקת קוד QR</h1>
+  <p>שלום {{ username }}! כדי להפעיל את אימות ה‑TOTP, סרוק/י את קוד ה‑QR באפליקציית המאמת (למשל Google Authenticator) או הזן/י את המפתח באופן ידני.</p>
+  <div style="text-align:center;">
+    <img src="{{ url_for('qrcode_image') }}" alt="QR Code for TOTP" />
+    <p><strong>URI:</strong> <code>{{ otpauth_uri }}</code></p>
+  </div>
+  <p><a href="{{ url_for('login') }}">להתחברות</a></p>
+{% endblock %}
